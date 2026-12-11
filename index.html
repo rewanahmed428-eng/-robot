@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>3D Robot Simulation - Brown & Beige</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>3D Robot Simulation</h2>
+<p>Interactive Robot Control - Brown & Beige Theme</p>
+
+<!-- مساحة الرسم -->
+<canvas id="canvas" width="500" height="500"></canvas>
+<br><br>
+
+<!-- أزرار التحكم -->
+<div class="group"><b>Head</b>
+    <button onclick="change('head', -0.2)">Left</button>
+    <button onclick="change('head', 0.2)">Right</button>
+</div>
+
+<div class="group"><b>Left Arm</b>
+    <button onclick="change('lArm', 0.2)">Up</button>
+    <button onclick="change('lArm', -0.2)">Down</button>
+</div>
+
+<div class="group"><b>Right Arm</b>
+    <button onclick="change('rArm', 0.2)">Up</button>
+    <button onclick="change('rArm', -0.2)">Down</button>
+</div>
+
+<div class="group"><b>Left Elbow</b>
+    <button onclick="change('lElb', 0.2)">Bend</button>
+    <button onclick="change('lElb', -0.2)">Straight</button>
+</div>
+
+<div class="group"><b>Right Elbow</b>
+    <button onclick="change('rElb', 0.2)">Bend</button>
+    <button onclick="change('rElb', -0.2)">Straight</button>
+</div>
+
+<div class="group"><b>Left Leg</b>
+    <button onclick="change('lLeg', -0.15)">Back</button>
+    <button onclick="change('lLeg', 0.15)">Forward</button>
+</div>
+
+<div class="group"><b>Right Leg</b>
+    <button onclick="change('rLeg', -0.15)">Back</button>
+    <button onclick="change('rLeg', 0.15)">Forward</button>
+</div>
+
+<div class="group"><b>Robot</b>
+    <button onclick="change('x', -0.1)">Move Left</button>
+    <button onclick="change('x', 0.1)">Move Right</button>
+</div>
+
+<div class="group"><b>Camera</b>
+    <button onclick="rotateView(-0.2, 0)">Left</button>
+    <button onclick="rotateView(0.2, 0)">Right</button>
+    <button onclick="rotateView(0, -0.15)">Up</button>
+    <button onclick="rotateView(0, 0.15)">Down</button>
+</div>
+
+<div class="group"><b>Walk</b>
+    <button onclick="startWalk()">Walk</button>
+    <button onclick="stopWalk()">Stop</button>
+    <button onclick="resetRobot()">Reset</button>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

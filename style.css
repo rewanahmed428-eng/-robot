@@ -1,0 +1,44 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f5eeda; /* بيج فاتح للخلفية */
+    text-align: center;
+}
+
+h2 {
+    color: #5c3a21; /* بني غامق للعنوان */
+}
+
+canvas {
+    border: 2px solid #5c3a21;
+    background: #fff8e7; /* بيج جوه الكانفس */
+}
+
+.group {
+    display: inline-block;
+    margin: 4px 8px;
+    padding: 6px 10px;
+    background: #fff8e7; /* بيج */
+    border: 1px solid #a67c52; /* بني فاتح */
+    border-radius: 6px;
+}
+
+.group b {
+    display: block;
+    margin-bottom: 4px;
+    font-size: 13px;
+    color: #5c3a21;
+}
+
+button {
+    margin: 2px;
+    padding: 5px 10px;
+    cursor: pointer;
+    background: #8b5e3c; /* بني للزرار */
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+button:hover {
+    background: #5c3a21; /* بني أغمق لما تحطي الماوس */
+}
